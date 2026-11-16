@@ -37,7 +37,7 @@
           "llm-provider"
         ],
         "sortKeys": {
-          "stars": 66928
+          "stars": 76807
         }
       },
       "versions": [
@@ -71,13 +71,13 @@
           "plugin-manager"
         ],
         "sortKeys": {
-          "stars": 11628
+          "stars": 12597
         }
       },
       "versions": [
         {
-          "version": "1.73.16",
-          "publishTimestamp": 1794156839,
+          "version": "1.73.20",
+          "publishTimestamp": 1794775523,
           "source": {
             "type": "npm"
           },
@@ -110,52 +110,15 @@
           "coding-agent"
         ],
         "sortKeys": {
-          "stars": 7284
+          "stars": 7782
         }
       },
       "versions": [
         {
-          "version": "0.19.0",
-          "publishTimestamp": 1793936210,
+          "version": "0.20.1",
+          "publishTimestamp": 1794665901,
           "source": {
             "type": "npm"
-          },
-          "engines": {}
-        }
-      ]
-    },
-    {
-      "name": "@dsh-external/dsh-super-injector",
-      "title": "DSH Super Injector",
-      "description": "dsh-routing-suite 分发入口：DSH 超级模组注入器（BepInEx 式运行时注入，免重启）+ router-standard 预设仓库。插件入口为 injector/，预设位于 preset/。",
-      "homepage": "https://github.com/yjh051108/dsh-routing-suite",
-      "repository": {
-        "url": "https://github.com/yjh051108/dsh-routing-suite"
-      },
-      "metadata": {
-        "keywords": [
-          "dsh",
-          "dsh-plugin",
-          "deepseek-harness",
-          "injector",
-          "super-injector",
-          "preset",
-          "router-standard",
-          "cordis",
-          "progressive-disclosure"
-        ],
-        "sortKeys": {
-          "stars": 7012
-        }
-      },
-      "versions": [
-        {
-          "version": "0.3.3",
-          "publishTimestamp": 1789773057,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/yjh051108/dsh-routing-suite",
-            "commit": "195273352f23bff7f9023ebe2ec0cdbdf9c98f10"
           },
           "engines": {}
         }
@@ -180,7 +143,7 @@
           "background"
         ],
         "sortKeys": {
-          "stars": 6123
+          "stars": 7145
         }
       },
       "versions": [
@@ -193,6 +156,43 @@
           "engines": {
             "dsh": "^0.2.0-rc.1"
           }
+        }
+      ]
+    },
+    {
+      "name": "@dsh-external/dsh-super-injector",
+      "title": "DSH Super Injector",
+      "description": "dsh-routing-suite 分发入口：DSH 超级模组注入器（BepInEx 式运行时注入，免重启）+ router-standard 预设仓库。插件入口为 injector/，预设位于 preset/。",
+      "homepage": "https://github.com/yjh051108/dsh-routing-suite",
+      "repository": {
+        "url": "https://github.com/yjh051108/dsh-routing-suite"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "deepseek-harness",
+          "injector",
+          "super-injector",
+          "preset",
+          "router-standard",
+          "cordis",
+          "progressive-disclosure"
+        ],
+        "sortKeys": {
+          "stars": 7028
+        }
+      },
+      "versions": [
+        {
+          "version": "0.3.3",
+          "publishTimestamp": 1789773057,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/yjh051108/dsh-routing-suite",
+            "commit": "195273352f23bff7f9023ebe2ec0cdbdf9c98f10"
+          },
+          "engines": {}
         }
       ]
     },
@@ -216,55 +216,18 @@
           "ui"
         ],
         "sortKeys": {
-          "stars": 4744
+          "stars": 5175
         }
       },
       "versions": [
         {
-          "version": "0.83.0",
-          "publishTimestamp": 1794159997,
+          "version": "0.85.1",
+          "publishTimestamp": 1794768513,
           "source": {
             "type": "npm"
           },
           "engines": {
             "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1"
-          }
-        }
-      ]
-    },
-    {
-      "name": "@nanmicoder/dsh-agent-teams",
-      "title": "DSH Agent Teams",
-      "description": "AgentTeams for DeepSeek Harness: multi-agent team collaboration (captain, members, tasks with dependencies, messaging) driven by natural language, with a tree monitor in the web GUI",
-      "author": "程序员阿江 (Relakkes)",
-      "homepage": "https://github.com/NanmiCoder/dsh-agent-teams#readme",
-      "repository": {
-        "url": "https://github.com/NanmiCoder/dsh-agent-teams"
-      },
-      "metadata": {
-        "keywords": [
-          "dsh",
-          "dsh-plugin",
-          "deepseek-harness",
-          "agent-teams",
-          "multi-agent",
-          "subagent",
-          "ai-agent",
-          "llm"
-        ],
-        "sortKeys": {
-          "stars": 2806
-        }
-      },
-      "versions": [
-        {
-          "version": "0.1.29",
-          "publishTimestamp": 1793933836,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.1.2-alpha.2"
           }
         }
       ]
@@ -290,17 +253,54 @@
           "webrtc"
         ],
         "sortKeys": {
-          "stars": 2390
+          "stars": 3036
         }
       },
       "versions": [
         {
-          "version": "0.6.4",
-          "publishTimestamp": 1794144859,
+          "version": "0.6.5",
+          "publishTimestamp": 1794677956,
           "source": {
             "type": "npm"
           },
           "engines": {}
+        }
+      ]
+    },
+    {
+      "name": "@nanmicoder/dsh-agent-teams",
+      "title": "DSH Agent Teams",
+      "description": "AgentTeams for DeepSeek Harness: multi-agent team collaboration (captain, members, tasks with dependencies, messaging) driven by natural language, with a tree monitor in the web GUI",
+      "author": "程序员阿江 (Relakkes)",
+      "homepage": "https://github.com/NanmiCoder/dsh-agent-teams#readme",
+      "repository": {
+        "url": "https://github.com/NanmiCoder/dsh-agent-teams"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "deepseek-harness",
+          "agent-teams",
+          "multi-agent",
+          "subagent",
+          "ai-agent",
+          "llm"
+        ],
+        "sortKeys": {
+          "stars": 2971
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.30",
+          "publishTimestamp": 1794540711,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-alpha.2"
+          }
         }
       ]
     },
@@ -324,7 +324,7 @@
           "modeling"
         ],
         "sortKeys": {
-          "stars": 1908
+          "stars": 2136
         }
       },
       "versions": [
@@ -333,39 +333,6 @@
           "publishTimestamp": 1793865233,
           "source": {
             "type": "npm"
-          },
-          "engines": {}
-        }
-      ]
-    },
-    {
-      "name": "aegis",
-      "title": "Aegis",
-      "author": "killdream",
-      "repository": {
-        "url": "https://github.com/GanyuanRan/Aegis"
-      },
-      "metadata": {
-        "keywords": [
-          "pi-package",
-          "agent-skills",
-          "aegis",
-          "method-pack",
-          "dsh-plugin",
-          "deepseek-harness"
-        ],
-        "sortKeys": {
-          "stars": 1424
-        }
-      },
-      "versions": [
-        {
-          "version": "2.15.0",
-          "publishTimestamp": 1793806815,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "952b150a16b9cf9c702022ea779bcc6750b0d48d"
           },
           "engines": {}
         }
@@ -390,15 +357,48 @@
           "credits"
         ],
         "sortKeys": {
-          "stars": 1366
+          "stars": 1666
         }
       },
       "versions": [
         {
-          "version": "5.21.2",
-          "publishTimestamp": 1794160305,
+          "version": "5.24.9",
+          "publishTimestamp": 1794816112,
           "source": {
             "type": "npm"
+          },
+          "engines": {}
+        }
+      ]
+    },
+    {
+      "name": "aegis",
+      "title": "Aegis",
+      "author": "killdream",
+      "repository": {
+        "url": "https://github.com/GanyuanRan/Aegis"
+      },
+      "metadata": {
+        "keywords": [
+          "pi-package",
+          "agent-skills",
+          "aegis",
+          "method-pack",
+          "dsh-plugin",
+          "deepseek-harness"
+        ],
+        "sortKeys": {
+          "stars": 1443
+        }
+      },
+      "versions": [
+        {
+          "version": "2.15.2",
+          "publishTimestamp": 1794633268,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/GanyuanRan/Aegis",
+            "commit": "ab3e7710496e638823162d6aa46c3ca525b0acd2"
           },
           "engines": {}
         }
@@ -423,57 +423,18 @@
           "duty"
         ],
         "sortKeys": {
-          "stars": 1340
+          "stars": 1419
         }
       },
       "versions": [
         {
-          "version": "2.5.1",
-          "publishTimestamp": 1794171261,
+          "version": "2.5.2",
+          "publishTimestamp": 1794500423,
           "source": {
             "type": "npm"
           },
           "engines": {
             "dsh": ">=0.1.7-rc.1"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-vision-router",
-      "title": "DSH Vision Router",
-      "description": "Eyes for text-only DeepSeek Harness agents: built-in free vision chain + pixel-level tools. Remote vision providers, including the default free fallback, receive image content unless strict local-only use is configured.",
-      "author": "ysr182",
-      "homepage": "https://github.com/ysr666/dsh-vision-router",
-      "repository": {
-        "url": "https://github.com/ysr666/dsh-vision-router"
-      },
-      "metadata": {
-        "keywords": [
-          "deepseek-harness",
-          "dsh",
-          "vision",
-          "vision-tools",
-          "multimodal",
-          "openrouter",
-          "image",
-          "ocr",
-          "screenshot",
-          "plugin"
-        ],
-        "sortKeys": {
-          "stars": 1248
-        }
-      },
-      "versions": [
-        {
-          "version": "3.1.5",
-          "publishTimestamp": 1794165645,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.1.5-rc.1 <0.2.0-0 || >=0.2.0-rc.2 <0.3.0-0"
           }
         }
       ]
