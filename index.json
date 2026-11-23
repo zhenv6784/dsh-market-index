@@ -37,7 +37,7 @@
           "llm-provider"
         ],
         "sortKeys": {
-          "stars": 76807
+          "stars": 84709
         }
       },
       "versions": [
@@ -71,13 +71,13 @@
           "plugin-manager"
         ],
         "sortKeys": {
-          "stars": 12597
+          "stars": 13308
         }
       },
       "versions": [
         {
-          "version": "1.73.20",
-          "publishTimestamp": 1794775523,
+          "version": "1.80.0",
+          "publishTimestamp": 1795363612,
           "source": {
             "type": "npm"
           },
@@ -110,13 +110,13 @@
           "coding-agent"
         ],
         "sortKeys": {
-          "stars": 7782
+          "stars": 8145
         }
       },
       "versions": [
         {
-          "version": "0.20.1",
-          "publishTimestamp": 1794665901,
+          "version": "0.20.2",
+          "publishTimestamp": 1795062733,
           "source": {
             "type": "npm"
           },
@@ -143,13 +143,13 @@
           "background"
         ],
         "sortKeys": {
-          "stars": 7145
+          "stars": 7952
         }
       },
       "versions": [
         {
-          "version": "1.4.2",
-          "publishTimestamp": 1793903239,
+          "version": "1.4.3",
+          "publishTimestamp": 1795020990,
           "source": {
             "type": "npm"
           },
@@ -180,7 +180,7 @@
           "progressive-disclosure"
         ],
         "sortKeys": {
-          "stars": 7028
+          "stars": 7026
         }
       },
       "versions": [
@@ -216,13 +216,13 @@
           "ui"
         ],
         "sortKeys": {
-          "stars": 5175
+          "stars": 5442
         }
       },
       "versions": [
         {
-          "version": "0.85.1",
-          "publishTimestamp": 1794768513,
+          "version": "0.87.1",
+          "publishTimestamp": 1795371681,
           "source": {
             "type": "npm"
           },
@@ -253,13 +253,13 @@
           "webrtc"
         ],
         "sortKeys": {
-          "stars": 3036
+          "stars": 3616
         }
       },
       "versions": [
         {
-          "version": "0.6.5",
-          "publishTimestamp": 1794677956,
+          "version": "0.6.7",
+          "publishTimestamp": 1795239817,
           "source": {
             "type": "npm"
           },
@@ -288,13 +288,13 @@
           "llm"
         ],
         "sortKeys": {
-          "stars": 2971
+          "stars": 3073
         }
       },
       "versions": [
         {
-          "version": "0.1.30",
-          "publishTimestamp": 1794540711,
+          "version": "0.1.31",
+          "publishTimestamp": 1795024181,
           "source": {
             "type": "npm"
           },
@@ -324,7 +324,7 @@
           "modeling"
         ],
         "sortKeys": {
-          "stars": 2136
+          "stars": 2252
         }
       },
       "versions": [
@@ -357,13 +357,13 @@
           "credits"
         ],
         "sortKeys": {
-          "stars": 1666
+          "stars": 1944
         }
       },
       "versions": [
         {
-          "version": "5.24.9",
-          "publishTimestamp": 1794816112,
+          "version": "5.31.2",
+          "publishTimestamp": 1795437245,
           "source": {
             "type": "npm"
           },
@@ -372,35 +372,99 @@
       ]
     },
     {
-      "name": "aegis",
-      "title": "Aegis",
-      "author": "killdream",
+      "name": "dsh-deja",
+      "title": "DSH Deja",
+      "description": "Repository-root manifest for the DeepSeek Harness plugin that lives in extensions/dsh — the same package published to npm as dsh-deja. It re-exports the subdirectory so the plugin installs from a bare git URL or from github:vshulcz/deja-vu#path:extensions/dsh; the npm package is the shorter path. The repository itself is the Go project behind the deja binary.",
+      "author": "vshulcz",
+      "homepage": "https://vshulcz.github.io/deja-vu/guide/memory-for-dsh.html",
       "repository": {
-        "url": "https://github.com/GanyuanRan/Aegis"
+        "url": "https://github.com/vshulcz/deja-vu"
       },
       "metadata": {
         "keywords": [
-          "pi-package",
-          "agent-skills",
-          "aegis",
-          "method-pack",
+          "dsh",
           "dsh-plugin",
-          "deepseek-harness"
+          "deepseek-harness",
+          "memory",
+          "recall",
+          "session-history",
+          "migration",
+          "agent-memory",
+          "ai-memory",
+          "coding-agent",
+          "claude-code",
+          "claude-code-memory",
+          "codex",
+          "cursor",
+          "gemini-cli",
+          "mcp",
+          "mcp-server",
+          "session-search",
+          "local-first",
+          "claude"
         ],
         "sortKeys": {
-          "stars": 1443
+          "stars": 1658
         }
       },
       "versions": [
         {
-          "version": "2.15.2",
-          "publishTimestamp": 1794633268,
+          "version": "0.25.0",
+          "publishTimestamp": 1795297712,
           "source": {
-            "type": "git",
-            "url": "https://github.com/GanyuanRan/Aegis",
-            "commit": "ab3e7710496e638823162d6aa46c3ca525b0acd2"
+            "type": "npm"
           },
-          "engines": {}
+          "engines": {
+            "dsh": ">=0.2.0-rc.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-free-search",
+      "title": "DSH Free Search",
+      "description": "Free web search for DeepSeek Harness: 42 engines (Bing/DuckDuckGo/AnySearch/SearXNG/Exa/Tavily/Keenable/Firecrawl/Parallel/Brave/Zhipu/You.com keyless; Zhihu global/site via MCP and Perplexity/SerpBase/DeepSeek (official + native tools/search)/Baidu/Kimi/Aliyun/Doubao/Google CSE/Metaso/Yandex/Yuanbao/SpecStream with key; OpenAI/Gemini/Claude model built-in search, explicit-only) + auto smart routing + global engine enable/disable & fallback priority + editable zh/en language pools + multi mode (parallel full language-pool merge) + multi_search cross-source tool + failure-aware fallback (quota/auth cooldown, transient retry, fallbackOn) + time filtering + platform search + domain blocklist (blockedDomains) + web_fetch, with web settings UI, plus a standalone stdio MCP server.",
+      "author": "dddmuc",
+      "repository": {
+        "url": "https://github.com/DDDMUC/dsh-free-search"
+      },
+      "metadata": {
+        "keywords": [
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "web-search",
+          "duckduckgo",
+          "bing",
+          "tavily",
+          "exa",
+          "keenable",
+          "firecrawl",
+          "parallel",
+          "perplexity",
+          "serpbase",
+          "serply",
+          "outcrawl",
+          "specstream",
+          "search",
+          "free",
+          "brave",
+          "zhipu"
+        ],
+        "sortKeys": {
+          "stars": 1630
+        }
+      },
+      "versions": [
+        {
+          "version": "0.9.82",
+          "publishTimestamp": 1795347634,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+          }
         }
       ]
     },
@@ -423,13 +487,13 @@
           "duty"
         ],
         "sortKeys": {
-          "stars": 1419
+          "stars": 1469
         }
       },
       "versions": [
         {
-          "version": "2.5.2",
-          "publishTimestamp": 1794500423,
+          "version": "2.5.3",
+          "publishTimestamp": 1795429057,
           "source": {
             "type": "npm"
           },
