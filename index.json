@@ -37,7 +37,7 @@
           "llm-provider"
         ],
         "sortKeys": {
-          "stars": 84709
+          "stars": 91231
         }
       },
       "versions": [
@@ -71,17 +71,52 @@
           "plugin-manager"
         ],
         "sortKeys": {
-          "stars": 13308
+          "stars": 13861
         }
       },
       "versions": [
         {
-          "version": "1.80.0",
-          "publishTimestamp": 1795363612,
+          "version": "1.85.1",
+          "publishTimestamp": 1795930907,
           "source": {
             "type": "npm"
           },
           "engines": {}
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-wallpaper-engine",
+      "title": "DSH Plugin Wallpaper Engine",
+      "description": "Wallpaper Engine backgrounds for the DSH web GUI: render your local Wallpaper Engine wallpapers behind the chat — Scene and Web in real time through the bundled WebWallGL engine, Video played directly — with iOS-style liquid glass, adjustable blur/scrim/border/opacity, custom typography and caret, and a liquid-glass makeover of the whole settings window. Prerequisite: DeepSeek Harness 0.2 kernel (including 0.2.0-rc.1/rc.2) and Node.js >=22.12.0. No version restriction on dsh-better-sidebar.",
+      "author": "chensyovo",
+      "repository": {
+        "url": "https://github.com/elysia395/dsh-wallpaper-engine"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "deepseek-harness",
+          "wallpaper",
+          "wallpaper-engine",
+          "theme",
+          "background"
+        ],
+        "sortKeys": {
+          "stars": 8473
+        }
+      },
+      "versions": [
+        {
+          "version": "1.4.3",
+          "publishTimestamp": 1795020990,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "^0.2.0-rc.1"
+          }
         }
       ]
     },
@@ -110,7 +145,7 @@
           "coding-agent"
         ],
         "sortKeys": {
-          "stars": 8145
+          "stars": 8464
         }
       },
       "versions": [
@@ -121,41 +156,6 @@
             "type": "npm"
           },
           "engines": {}
-        }
-      ]
-    },
-    {
-      "name": "dsh-plugin-wallpaper-engine",
-      "title": "DSH Plugin Wallpaper Engine",
-      "description": "Wallpaper Engine backgrounds for the DSH web GUI: render your local Wallpaper Engine wallpapers behind the chat — Scene and Web in real time through the bundled WebWallGL engine, Video played directly — with iOS-style liquid glass, adjustable blur/scrim/border/opacity, custom typography and caret, and a liquid-glass makeover of the whole settings window. Prerequisite: DeepSeek Harness 0.2 kernel (including 0.2.0-rc.1/rc.2) and Node.js >=22.12.0. No version restriction on dsh-better-sidebar.",
-      "author": "chensyovo",
-      "repository": {
-        "url": "https://github.com/elysia395/dsh-wallpaper-engine"
-      },
-      "metadata": {
-        "keywords": [
-          "dsh",
-          "dsh-plugin",
-          "deepseek-harness",
-          "wallpaper",
-          "wallpaper-engine",
-          "theme",
-          "background"
-        ],
-        "sortKeys": {
-          "stars": 7952
-        }
-      },
-      "versions": [
-        {
-          "version": "1.4.3",
-          "publishTimestamp": 1795020990,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": "^0.2.0-rc.1"
-          }
         }
       ]
     },
@@ -180,7 +180,7 @@
           "progressive-disclosure"
         ],
         "sortKeys": {
-          "stars": 7026
+          "stars": 7027
         }
       },
       "versions": [
@@ -216,18 +216,18 @@
           "ui"
         ],
         "sortKeys": {
-          "stars": 5442
+          "stars": 5619
         }
       },
       "versions": [
         {
-          "version": "0.87.1",
-          "publishTimestamp": 1795371681,
+          "version": "0.89.0",
+          "publishTimestamp": 1796024487,
           "source": {
             "type": "npm"
           },
           "engines": {
-            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1"
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1 || >=0.2.3-alpha.3"
           }
         }
       ]
@@ -253,13 +253,13 @@
           "webrtc"
         ],
         "sortKeys": {
-          "stars": 3616
+          "stars": 4034
         }
       },
       "versions": [
         {
-          "version": "0.6.7",
-          "publishTimestamp": 1795239817,
+          "version": "0.6.8",
+          "publishTimestamp": 1795587049,
           "source": {
             "type": "npm"
           },
@@ -288,7 +288,7 @@
           "llm"
         ],
         "sortKeys": {
-          "stars": 3073
+          "stars": 3149
         }
       },
       "versions": [
@@ -324,7 +324,7 @@
           "modeling"
         ],
         "sortKeys": {
-          "stars": 2252
+          "stars": 2353
         }
       },
       "versions": [
@@ -357,17 +357,65 @@
           "credits"
         ],
         "sortKeys": {
-          "stars": 1944
+          "stars": 2142
         }
       },
       "versions": [
         {
-          "version": "5.31.2",
-          "publishTimestamp": 1795437245,
+          "version": "5.35.0",
+          "publishTimestamp": 1796028543,
           "source": {
             "type": "npm"
           },
           "engines": {}
+        }
+      ]
+    },
+    {
+      "name": "dsh-free-search",
+      "title": "DSH Free Search",
+      "description": "Free web search for DeepSeek Harness: 42 engines (Bing/DuckDuckGo/AnySearch/SearXNG/Exa/Tavily/Keenable/Firecrawl/Parallel/Brave/Zhipu/You.com keyless; Zhihu global/site via MCP and Perplexity/SerpBase/DeepSeek (official + native tools/search)/Baidu/Kimi/Aliyun/Doubao/Google CSE/Metaso/Yandex/Yuanbao/SpecStream with key; OpenAI/Gemini/Claude model built-in search, explicit-only) + auto smart routing + global engine enable/disable & fallback priority + editable zh/en language pools + multi mode (parallel full language-pool merge) + multi_search cross-source tool + failure-aware fallback (quota/auth cooldown, transient retry, fallbackOn) + time filtering + platform search + domain blocklist (blockedDomains) + web_fetch, with web settings UI, plus a standalone stdio MCP server.",
+      "author": "dddmuc",
+      "repository": {
+        "url": "https://github.com/DDDMUC/dsh-free-search"
+      },
+      "metadata": {
+        "keywords": [
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "web-search",
+          "duckduckgo",
+          "bing",
+          "tavily",
+          "exa",
+          "keenable",
+          "firecrawl",
+          "parallel",
+          "perplexity",
+          "serpbase",
+          "serply",
+          "outcrawl",
+          "specstream",
+          "search",
+          "free",
+          "brave",
+          "zhipu"
+        ],
+        "sortKeys": {
+          "stars": 1817
+        }
+      },
+      "versions": [
+        {
+          "version": "0.9.93",
+          "publishTimestamp": 1796037948,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+          }
         }
       ]
     },
@@ -404,101 +452,18 @@
           "claude"
         ],
         "sortKeys": {
-          "stars": 1658
+          "stars": 1704
         }
       },
       "versions": [
         {
-          "version": "0.25.0",
-          "publishTimestamp": 1795297712,
+          "version": "0.25.2",
+          "publishTimestamp": 1795902385,
           "source": {
             "type": "npm"
           },
           "engines": {
             "dsh": ">=0.2.0-rc.2"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-free-search",
-      "title": "DSH Free Search",
-      "description": "Free web search for DeepSeek Harness: 42 engines (Bing/DuckDuckGo/AnySearch/SearXNG/Exa/Tavily/Keenable/Firecrawl/Parallel/Brave/Zhipu/You.com keyless; Zhihu global/site via MCP and Perplexity/SerpBase/DeepSeek (official + native tools/search)/Baidu/Kimi/Aliyun/Doubao/Google CSE/Metaso/Yandex/Yuanbao/SpecStream with key; OpenAI/Gemini/Claude model built-in search, explicit-only) + auto smart routing + global engine enable/disable & fallback priority + editable zh/en language pools + multi mode (parallel full language-pool merge) + multi_search cross-source tool + failure-aware fallback (quota/auth cooldown, transient retry, fallbackOn) + time filtering + platform search + domain blocklist (blockedDomains) + web_fetch, with web settings UI, plus a standalone stdio MCP server.",
-      "author": "dddmuc",
-      "repository": {
-        "url": "https://github.com/DDDMUC/dsh-free-search"
-      },
-      "metadata": {
-        "keywords": [
-          "deepseek-harness",
-          "dsh",
-          "dsh-plugin",
-          "web-search",
-          "duckduckgo",
-          "bing",
-          "tavily",
-          "exa",
-          "keenable",
-          "firecrawl",
-          "parallel",
-          "perplexity",
-          "serpbase",
-          "serply",
-          "outcrawl",
-          "specstream",
-          "search",
-          "free",
-          "brave",
-          "zhipu"
-        ],
-        "sortKeys": {
-          "stars": 1630
-        }
-      },
-      "versions": [
-        {
-          "version": "0.9.82",
-          "publishTimestamp": 1795347634,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-bili-scroll",
-      "title": "DSH Bili Scroll",
-      "description": "DSH 插件：每天替你刷一轮 B站 —— 读字幕挑出值得的、写一份日报，值得的就 @ 你",
-      "author": "cloverzz",
-      "homepage": "https://github.com/c1overzz/dsh-bili-scroll#readme",
-      "repository": {
-        "url": "https://github.com/c1overzz/dsh-bili-scroll"
-      },
-      "metadata": {
-        "keywords": [
-          "dsh",
-          "dsh-plugin",
-          "deepseek-harness",
-          "bilibili",
-          "mcp",
-          "duty"
-        ],
-        "sortKeys": {
-          "stars": 1469
-        }
-      },
-      "versions": [
-        {
-          "version": "2.5.3",
-          "publishTimestamp": 1795429057,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.1.7-rc.1"
           }
         }
       ]
